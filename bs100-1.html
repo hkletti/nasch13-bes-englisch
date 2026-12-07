@@ -30,12 +30,14 @@
 <div class="card">
   <h2><span class="n">1</span> Mein Ziel</h2>
   <p><span class="verb">Wähle</span> dein Ziel für diese Unit.</p>
-  <select data-k="ziel"><option></option><option>Ich will alle Blätter schaffen.</option><option>Ich will den Lerncheck bestehen.</option><option>Ich will 10 neue englische Wörter können.</option><option>Ich will jede Stunde da sein und mitmachen.</option></select>
+  <div class="how no-print"><b>So geht's:</b><span>👆 Auswählen</span></div>
+  <select data-k="ziel"><option value="">wählen …</option><option>Ich will alle Blätter schaffen.</option><option>Ich will den Lerncheck bestehen.</option><option>Ich will 10 neue englische Wörter können.</option><option>Ich will jede Stunde da sein und mitmachen.</option></select>
 </div>
 
 <div class="card sprint">
   <h2><span class="n">2</span> Meine Aufgaben</h2>
   <p><span class="verb">Hake ab</span>, was du geschafft hast.</p>
+  <div class="how no-print"><b>So geht's:</b><span>☑️ Kästchen antippen</span></div>
   <label class="check"><input type="checkbox" data-k="p1"><span><b>EN1-01</b> Wörter und Hören</span></label>
   <label class="check"><input type="checkbox" data-k="p2"><span><b>EN1-02</b> Sich vorstellen</span></label>
   <label class="check"><input type="checkbox" data-k="p3"><span><b>LC</b> Mini-Lerncheck Unit 1</span></label>
@@ -43,6 +45,7 @@
 
 <div class="card">
   <h2><span class="n">3</span> Jede Woche: kurz notieren</h2>
+  <div class="how no-print"><b>So geht's:</b><span>✏️ Schreiben</span></div>
   <label class="f">Das habe ich diese Woche geschafft:</label>
   <input type="text" data-k="su1">
   <label class="f">Das mache ich als Nächstes:</label>
@@ -53,8 +56,9 @@
 
 <div class="card proof">
   <h2><span class="n">4</span> Rückblick am Ende</h2>
+  <div class="how no-print"><b>So geht's:</b><span>👆 Auswählen</span><span>✏️ Schreiben</span><span>🙋 Zeigen und Kürzel holen</span></div>
   <label class="f">Wie lief die Unit für mich?</label>
-  <select data-k="r1"><option></option><option>😀 gut</option><option>🙂 okay</option><option>😕 schwer</option></select>
+  <select data-k="r1"><option value="">wählen …</option><option>😀 gut</option><option>🙂 okay</option><option>😕 schwer</option></select>
   <label class="f">Das kann ich jetzt auf Englisch:</label>
   <input type="text" data-k="r2">
   <label class="f">Bestätigt von (Kürzel der Lehrkraft)</label>
